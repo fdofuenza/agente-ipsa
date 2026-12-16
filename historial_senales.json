@@ -147,8 +147,12 @@
       "tipo": "VENTA",
       "precio": 3440.0,
       "score": 75,
-      "verificada": false,
-      "resultado": null
+      "verificada": true,
+      "resultado": {
+        "precio_final": 3520.0,
+        "variacion": 2.33,
+        "acerto": false
+      }
     }
   ]
 }
