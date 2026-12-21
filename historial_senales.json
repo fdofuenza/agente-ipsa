@@ -153,6 +153,16 @@
         "variacion": 2.33,
         "acerto": false
       }
+    },
+    {
+      "fecha": "2026-12-21",
+      "ticker": "CAP.SN",
+      "nombre": "CAP",
+      "tipo": "VENTA",
+      "precio": 3253.199951171875,
+      "score": 62,
+      "verificada": false,
+      "resultado": null
     }
   ]
 }
