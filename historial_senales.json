@@ -163,6 +163,16 @@
       "score": 62,
       "verificada": false,
       "resultado": null
+    },
+    {
+      "fecha": "2026-12-22",
+      "ticker": "CAP.SN",
+      "nombre": "CAP",
+      "tipo": "VENTA",
+      "precio": 3190.0,
+      "score": 75,
+      "verificada": false,
+      "resultado": null
     }
   ]
 }
