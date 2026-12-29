@@ -161,8 +161,12 @@
       "tipo": "VENTA",
       "precio": 3253.199951171875,
       "score": 62,
-      "verificada": false,
-      "resultado": null
+      "verificada": true,
+      "resultado": {
+        "precio_final": 3060.199951171875,
+        "variacion": -5.93,
+        "acerto": true
+      }
     },
     {
       "fecha": "2026-12-22",
@@ -171,8 +175,12 @@
       "tipo": "VENTA",
       "precio": 3190.0,
       "score": 75,
-      "verificada": false,
-      "resultado": null
+      "verificada": true,
+      "resultado": {
+        "precio_final": 3060.199951171875,
+        "variacion": -4.07,
+        "acerto": true
+      }
     },
     {
       "fecha": "2026-12-23",
