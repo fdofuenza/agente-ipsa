@@ -189,6 +189,20 @@
       "tipo": "VENTA",
       "precio": 3196.60009765625,
       "score": 65,
+      "verificada": true,
+      "resultado": {
+        "precio_final": 3120.0,
+        "variacion": -2.4,
+        "acerto": true
+      }
+    },
+    {
+      "fecha": "2026-12-30",
+      "ticker": "CAP.SN",
+      "nombre": "CAP",
+      "tipo": "VENTA",
+      "precio": 3120.0,
+      "score": 75,
       "verificada": false,
       "resultado": null
     }
